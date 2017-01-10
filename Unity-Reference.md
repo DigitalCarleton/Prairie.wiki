@@ -13,7 +13,7 @@ The following set of videos (each a digestible 3 minutes or so) will provide you
 Coming back from a long break from Unity and need a refresh? Coming from a different game engine, or a computer science background? Just don’t want to watch any videos and are confident you’ll pick it up? Here are a handful of key terms you’ll certainly want to refresh yourself on:
 
 | Unity Term | Similar Concepts | Definition |
-|-|-|-:|
+|-----|-----|-----|
 | Asset | Resource | Files which are saved in your project’s Assets directory. Everything which makes up your game is saved as an asset of various kinds (scenes, 3d models, textures, sounds, scripts, etc). |
 | Scene | Map, Level | A physical space containing other assets, arranged and configured to create an interactive experience. The end product of your project are the scenes you create. |
 | Game Object | Entity, Object | Instances of *anything* in the game scene. Including lights, text, players, walls, and even abstract things, like triggers. All Game Objects have a position, rotation, and size. |
