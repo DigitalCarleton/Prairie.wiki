@@ -24,3 +24,9 @@ Now, with this format selected for your story, simply press **Play.** This will 
 The JSON export gave you two files: a *plain* file and a *hierarchical* file. The plain file has *plain* at the beginning of its filename and the hierarchical file has *hierarchical* at the beginning.
 
 It is important that you use the **plain** file when importing your story into Prairie.
+
+
+***
+
+#### What next?
+Click [here](https://github.com/mjavaly/comps/wiki/Importing-Twine-Data-into-Unity-with-Prairie) to read about importing your Twine story JSON file into Unity with Prairie!
