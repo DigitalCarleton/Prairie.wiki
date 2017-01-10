@@ -1,1 +1,2 @@
-How to add interactions. Coming soon.
+Once an interaction is complete, it should appear in the "Add Component" dropdown list.
+
