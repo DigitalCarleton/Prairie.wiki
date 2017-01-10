@@ -29,4 +29,4 @@ It is important that you use the **plain** file when importing your story into P
 ***
 
 #### What next?
-Click [here](https://github.com/mjavaly/comps/wiki/Importing-Twine-Data-into-Unity-with-Prairie) to read about importing your Twine story JSON file into Unity with Prairie!
+Click [here](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie) to read about importing your Twine story JSON file into Unity with Prairie!
