@@ -1,1 +1,1 @@
-[Wiki Home](https://github.com/mjavaly/comps/wiki) | [Prairie Github](https://github.com/mjavaly/comps/)
+[Wiki Home](https://github.com/mjavaly/Prairie/wiki) | [Prairie Github](https://github.com/mjavaly/Prairie/)
