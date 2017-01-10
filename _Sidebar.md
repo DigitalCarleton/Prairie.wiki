@@ -12,6 +12,6 @@
 
 ##### Working with Twine
 * Twine Overview
-* [Exporting Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie)
+* [Exporting Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON)
 * [Importing Twine JSON into Unity](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie)
 * ...
