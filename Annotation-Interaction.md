@@ -1,6 +1,7 @@
 Annotation interactions are a way to add detailed information on an object, for the player to view in game.
 
-The most basic annotations can be added simply by writing in the text box provided in the inspector. 
+The most basic annotations can be added simply by writing in the text box provided in the inspector.
+
 ![Basic Annotation](https://media.giphy.com/media/l4q82Zvx2ZiuIzPSU/source.gif)
 
 For longer and more complex annotations, a text file can be imported. This text file must be withing the unity project structure. To do this, checkthe 'Use Text File' box, and choose the text file in the prompt.
