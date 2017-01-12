@@ -13,6 +13,10 @@
 * [Slideshow Interactions](https://github.com/mjavaly/Prairie/wiki/Slideshow-Interactions)
 * ...
 
+##### Annotations
+* Annotations Overview
+* [Adding Annotation Interactions](https://github.com/mjavaly/Prairie/wiki/Annotation-Interaction)
+
 ##### Working with Twine
 * [Twine Overview](https://github.com/mjavaly/Prairie/wiki/Twine-Overview)
 * [Exporting Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON)
