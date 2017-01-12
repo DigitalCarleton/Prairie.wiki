@@ -7,10 +7,9 @@
 * Prairie Basics
 
 ##### Interactions
+* [Interactions Overview](https://github.com/mjavaly/Prairie/wiki/Interactions-Overview)
 * [Adding Interactions](https://github.com/mjavaly/Prairie/wiki/Adding-interactions)
-* [Audio Interactions](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction)
-* [Component Toggle Interaction](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction)
-* [Slideshow Interactions](https://github.com/mjavaly/Prairie/wiki/Slideshow-Interactions)
+* [Interactions Catalog](https://github.com/mjavaly/Prairie/wiki/Interactions-Catolog)
 * ...
 
 ##### Annotations
