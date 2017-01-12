@@ -1,4 +1,4 @@
-# Adding Interactivity to your Game
+## Adding Interactivity to your Game
 
 In Prairie, an _Interaction_ is a any action your player can take by selecting an object in the environment. Prairie provides a rich set of interactive components for lots of uses, such as creating doors, rotatable objects, books, light switches, and more.
 
