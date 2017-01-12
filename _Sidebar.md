@@ -9,6 +9,7 @@
 ##### Interactions
 * [Adding Interactions](https://github.com/mjavaly/Prairie/wiki/Adding-interactions)
 * [Audio Interactions](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction)
+* [Component Toggle Interaction](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction)
 * ...
 
 ##### Working with Twine
