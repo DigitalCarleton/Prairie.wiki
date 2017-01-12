@@ -10,7 +10,6 @@
 * [Interactions Overview](https://github.com/mjavaly/Prairie/wiki/Interactions-Overview)
 * [Adding Interactions](https://github.com/mjavaly/Prairie/wiki/Adding-interactions)
 * [Interactions Catalog](https://github.com/mjavaly/Prairie/wiki/Interactions-Catalog)
-* ...
 
 ##### Annotations
 * Annotations Overview
