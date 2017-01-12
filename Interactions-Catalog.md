@@ -1,10 +1,17 @@
 # All Built-in Interactions
 
-* [Audio Interactions](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction)
-* [Component Toggle Interaction](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction)
-* [Slideshow Interactions](https://github.com/mjavaly/Prairie/wiki/Slideshow-Interactions)
-* [Annotation Interaction](https://github.com/mjavaly/Prairie/wiki/Annotation-Interaction)
+Prairie comes built-in with a bunch of interactions. Each interaction has a specific action that occurs when the player triggers it, and often the action can be used for multiple effects.
 
-...
+Below is a table of all the interactions Prairie comes packaged with.
 
-A table with the full list and a tiny overview of each
+| Name | Action | Uses | |
+|---|---|---|---|
+| Component Toggle | Toggles any other Unity component in the scene | Turn on/off lights, effects, physics objects, or custom scripts | [Usage](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction) |
+| Audio | Plays an audio clip | Interactive music players or triggering sound effects | [Usage](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction) |
+| Slideshow | Plays an series of images in order | Annotate objects with real world imagery, attach primary source scans on a book object, etc. | [Usage](https://github.com/mjavaly/Prairie/wiki/Slideshow-Interactions) |
+| Annotation | Shows description historic text | Annotate objects with detailed historical information | [Usage](https://github.com/mjavaly/Prairie/wiki/Annotation-Interaction) |
+| Tumble | Allows an object to be picked up | Detailed inspection of an object in your game |  |
+| Swivel | Swivels an object | Interactive doors |  |
+| Debug | Prints a message to the Unity console | Testing your game |  |
+| Trigger | Causes interactions on _other_ objects to activate | Triggering multiple actions at once or propagating an interaction to a different object |  |
+| NextTwine | Advances a Twine story to the selected `TwineNode` | Progressing through the Twine story imported into the game | [Twine Nodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes) |
