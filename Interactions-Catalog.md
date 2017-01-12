@@ -1,5 +1,3 @@
-# All Built-in Interactions
-
 Prairie comes built-in with a bunch of interactions. Each interaction has a specific action that occurs when the player triggers it, and often the action can be used for multiple effects.
 
 Below is a table of all the interactions Prairie comes packaged with.
