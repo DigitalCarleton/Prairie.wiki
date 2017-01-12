@@ -4,6 +4,8 @@ In Prairie, an _Interaction_ is a any action your player can take by selecting a
 
 An interaction occurs when an `Interactor` meets an object with one or more `Interactions` attached to it. Interactors are typically your game's player. When the player is facing and near an interactive object, pressing `F` will trigger all the interactions on the object.
 
+[All built-in Interactions](https://github.com/mjavaly/Prairie/wiki/Interactions-Catolog)
+
 ## Setting up Interactions
 
 Prairie provides a player prefab that you can drag-and-drop into your scene, which is already set up to move about the world and interact with the objects in your scene.
