@@ -7,7 +7,7 @@ In this tutorial, we'll show you
 ## Installing the JSON format in Twine
 In order to export your data to JSON, you need to add a JSON formatter to Twine. We'll use Cauli's [TwineJson](https://github.com/cauli/TwineJson) formatter. 
 
-To add this format, go to your Twine web interface and click *Formats* in the right-hand sidebar. In the screen that pops up, select the *Add a New Format* tab. Then, back in the *Story Formats* tab, click the Star button if you want to export to this format by default.
+To add this format, go to your Twine web interface and click *Formats* in the right-hand sidebar. In the screen that pops up, select the *Add a New Format* tab and type in "https://github.com/cauli/TwineJson". Then, back in the *Story Formats* tab, click the Star button if you want to export to this format by default.
 
 ![How to add the TwineJson format to Twine](https://media.giphy.com/media/l4JySgcP5EkcpGEaQ/giphy.gif)
 
