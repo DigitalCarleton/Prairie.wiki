@@ -139,9 +139,11 @@ Then, with the JSON file selected, go to the Unity menubar and click `Assets > I
 ## Link Twine nodes with their appropriate location/action
 When you're on the white platform, you want the `White platform` Twine node to be active. When you're on the red platform after clicking the cylinder, you want the `Red platform after clicking cylinder` node to be active. To make these things happen, we need to make those platforms have a `Trigger Area` component that will trigger a `Next Twine Node Interaction` when you enter those spaces.
 
-Let's handle the simplest Twine node interactions first -- the location-based ones. To do so, first add Unity Box Colliders to all of the platforms, and drag the collider to occupy the space you want to be triggered upon a player's entrance.
+Let's handle the simplest Twine node interactions first -- the location-based ones. To do so, first add Unity Box Colliders to all of the platforms, and drag the collider to occupy the space you want to be triggered upon a player's entrance. Then, **click the Is Trigger checkbox in the component GUI**.
 
 ![](https://media.giphy.com/media/l3q2GP8ejp8RRCew8/giphy.gif)
+
+**NOTE: These GIFs do not show the Is Trigger GUI checkbox being checked, but that is a necessary step!**
 
 Now, from the Prairie toolkit, add Trigger Area components to each platform. These Trigger Area components will be activated when the box collider is entered, and they will trigger any interactions attached to the planes.
 
