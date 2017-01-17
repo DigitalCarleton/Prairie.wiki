@@ -79,3 +79,8 @@ Click the sphere
      You win!
 
 ```
+
+## Exporting the story from Twine to JSON
+Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
+
+Now, let's create our environment in Unity.
