@@ -134,7 +134,7 @@ Let's add the Twine story we created earlier to Unity. Follow our tutorial on im
 
 Then, with the JSON file selected, go to the Unity menubar and click `Assets > Import Twine Data...`.
 
-![](https://media.giphy.com/media/26gsl1xy1MHOpcAjC/giphy.gif)
+![](https://media.giphy.com/media/l3q2wohZifCx6y7vO/giphy.gif)
 
 ## Link Twine nodes with their appropriate location/action
 When you're on the white platform, you want the `White platform` Twine node to be active. When you're on the red platform after clicking the cylinder, you want the `Red platform after clicking cylinder` node to be active. To make these things happen, we need to make those platforms have a `Trigger Area` component that will trigger a `Next Twine Node Interaction` when you enter those spaces.
