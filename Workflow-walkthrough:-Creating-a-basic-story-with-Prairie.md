@@ -1,6 +1,8 @@
 ## Introduction
 In this tutorial, we will follow the basic Prairie workflow for creating a story, from start to finish. We will begin by creating a simple story in Twine. In Unity, we will create a 3D environment in which our story will take place (we'll just use basic shapes -- no complex 3D modeling required!). Then we will tie everything together using Prairie interactions.
 
+**This tutorial assumes that you are working within the Prairie repository (so that you have access to the Prairie scripts and assets). In the future, this tutorial will be adjusted to work with external directories).**
+
 ### Story overview
 The space we will create has three platforms joined by paths. The platforms each have a different color: white, green, and red. The white platform is empty, the green platform has a cylinder on it, and the red platform has a sphere on it. Our story has a linear progression that will lead to victory. Here it is:
 
@@ -80,7 +82,34 @@ Click the sphere
 
 ```
 
-## Exporting the story from Twine to JSON
+### Exporting the story from Twine to JSON
 Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
 
-Now, let's create our environment in Unity.
+Now, let's create our 3D space in Unity.
+
+## Creating the space in Unity
+Begin by creating a new scene in Unity. Before we begin, note that everything in this section is from Unity's toolkit --- nothing from Prairie.
+
+**If you are working within the Prairie repository (as specified at the beginning of this tutorial), save your work into a folder called `Ignored`. This will be ignored by our repository.**
+
+In our blank scene, we want to add our three platforms, along with walkways between them. To do this, right click in the *Hierarchy* panel on the left and from the *3D Object* section, choose *Plane*. Repeat this three times to create our three planes. Name each plane according to its color (i.e. "Red platform", "Green platform", and "White platform").
+
+![](https://media.giphy.com/media/26xBt29ADc2251h0Q/giphy.gif)
+
+Now, we'll add colors to each plane to make them match up with their names. To do this, we'll create a Unity Material and set that material to have a color. We'll create one Material for red and one Material for green. The white platform is white by default, so we don't need to add any color to it.
+
+To create each Material, go to the Unity menubar and click "Assets". Then in the "Create" submenu, choose "Material". Do this three times, and name each Material after one of the colors we're using (green and red).
+
+![](https://media.giphy.com/media/l0ExtS8MknhOKNbwY/giphy.gif)
+
+To set each material's color, click the material and click the color chooser icon next to "Albedo". For easy access to a green and a red color, we'll use the XYZ axis controller GUI in the top right corner of the scene. (The X direction is red, the Y direction is green).
+
+![](https://media.giphy.com/media/26xBL18qMQEHSfgSA/giphy.gif)
+
+Now, drag each material onto its corresponding platform to color that platform.
+
+![](https://media.giphy.com/media/l3q2yPvwEaxyrDTDW/giphy.gif)
+
+With our planes colored, it is easy to separate them in the space. Leave the white platform where it is, and move the green and red platforms away from it as shown in the GIF below.
+
+![](https://media.giphy.com/media/l3q2TLlkFQQxILIBO/giphy.gif)
