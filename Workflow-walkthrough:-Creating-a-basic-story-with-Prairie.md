@@ -113,3 +113,7 @@ Now, drag each material onto its corresponding platform to color that platform.
 With our planes colored, it is easy to separate them in the space. Leave the white platform where it is, and move the green and red platforms away from it as shown in the GIF below.
 
 ![](https://media.giphy.com/media/l3q2TLlkFQQxILIBO/giphy.gif)
+
+After separating the planes, create two more planes to connect all the planes to the white plane.
+
+![](https://media.giphy.com/media/26gsfjDsdg7YA9Zwk/giphy.gif)
