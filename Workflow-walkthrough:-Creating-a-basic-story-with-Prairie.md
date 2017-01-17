@@ -143,3 +143,10 @@ Let's handle the simplest Twine node interactions first -- the location-based on
 
 ![](https://media.giphy.com/media/l3q2GP8ejp8RRCew8/giphy.gif)
 
+Now, from the Prairie toolkit, add Trigger Area components to each platform. These Trigger Area components will be activated when the box collider is entered, and they will trigger any interactions attached to the planes.
+
+![](https://media.giphy.com/media/l0Ex7gnssxc1Tlnag/giphy.gif)
+
+The only interaction we want these Trigger Areas to trigger (in this tutorial, at least) are `Next Twine Node Interaction`s. So, we will add one of these interactions to each. For each of the planes, add one of these interactions, and for the "Next Twine Node Object" parameter in the component, drag in the node that corresponds to that location from the Story object in the Hierarchy panel (so in the "Next Twine Node Object" parameter for the green plane's `Next Twine Node Interaction`, drag the "Green Platform" node from the Story object in the Hierarchy panel).
+
+![](https://media.giphy.com/media/l3q2Sfh2bt0iDc4vu/giphy.gif)
