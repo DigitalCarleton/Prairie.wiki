@@ -127,5 +127,11 @@ Make sure you position your Interactor on top of the white plane (otherwise it w
 
 ![](https://media.giphy.com/media/l0Ex8JsK8UPKPOBnW/giphy.gif)
 
+## Adding the Twine story to Unity
+Let's add the Twine story we created earlier to Unity. Follow our tutorial on importing a Twine story into your project [here](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). Essentially, you need to drag the JSON file into your project directory in Unity.
 
+![](https://media.giphy.com/media/l0Exlybx6deUAeZpK/giphy.gif)
 
+Then, go to the Unity menubar and click `Assets > Import Twine Data...`.
+
+![](https://media.giphy.com/media/26gsl1xy1MHOpcAjC/giphy.gif)
