@@ -1,6 +1,7 @@
 ### Prairie Guide
 
 [Wiki Home](https://github.com/mjavaly/Prairie/wiki)
+[A basic walkthrough of the Prairie workflow](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
 
 ##### Getting Started
 * [Unity Reference](https://github.com/mjavaly/Prairie/wiki/Unity-Reference)
