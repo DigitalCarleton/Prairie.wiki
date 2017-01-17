@@ -13,7 +13,7 @@ Our repo contains some superfluous content for internal testing and development.
 - `Project/Assets/Prairie/Framework/`
 - `Project/Assets/Editor`
 
-> The `Editor` folder is special. While the other folders can be placed _anywhere_ inside your project's `Assets/` folder (and be renamed and reorganized), the `Editor` folder _must_ be placed at the root of your `Assets/` directory, and must be called "Editor".
+> **Note:** The `Editor` folder is special. While the other folders can be placed _anywhere_ inside your project's `Assets/` folder (and be renamed and reorganized), the `Editor` folder _must_ be placed at the root of your `Assets/` directory, and must be called "Editor".
 
 # Beta Build Installation
 Currently, there is no stable build intended for public release.
