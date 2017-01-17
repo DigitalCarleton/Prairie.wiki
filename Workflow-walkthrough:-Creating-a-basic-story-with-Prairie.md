@@ -175,3 +175,6 @@ So, we need to add another `Next Twine Node Interaction` to the Red Platform obj
 Now, let's add the final `Next Twine Node Interaction` interaction to the sphere. This interaction should activate the "Click the sphere" node (and it will only be triggered if the currently active node is the "Red platform after clicking cylinder" node, since that is the only parent node of "Click the sphere").
 
 **Note:** When we add these interactions for clicking objects, you can enter text in the component's prompt field. This text will show the user a prompt when they mouse over your object: "Press F to {prompt here}." So, perhaps some good prompt text would be "touch the cylinder" and "touch the sphere" for the respective interactions.
+
+## The end!
+You've now reviewed some basic Prairie concepts while creating a very simple game! Try pressing Play to see what you've created.
