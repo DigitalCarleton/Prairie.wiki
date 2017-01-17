@@ -166,4 +166,12 @@ Now, when you interact with the cylinder (**while in the "Green Platform" Twine 
 
 ![](https://media.giphy.com/media/l3q2Fz5RKRLgBPq2A/giphy.gif)
 
-After we've clicked the cylinder, we should be able to click the sphere and enter the "victory state" (the node with the title "Click the sphere"). This node is only reachable from the "Red platform after clicking cylinder" node. So, when we're in the "Click the cylinder node", we want to enter the "Red platform after clicking cylinder" node upon entering the red platform again. Since we can only trigger `Next Twine Node Interaction`s that trigger child Twine nodes of our current Twine node, we don't have to worry about entering the red platform activating the old "Red platform" node since that node isn't a child of "Click the cylinder node".
+After we've clicked the cylinder, we should be able to click the sphere and enter the "victory state" (the node with the title "Click the sphere"). This node is only reachable from the "Red platform after clicking cylinder" node. So, when we're in the "Click the cylinder node", we want to enter the "Red platform after clicking cylinder" node upon entering the red platform again. Since we can only trigger `Next Twine Node Interaction`s that trigger child Twine nodes of our current Twine node, we don't have to worry about triggering the Red Platform's other `Next Twine Node Interaction`, the one that triggers the old "Red platform" node, since that node isn't a child of "Click the cylinder node".
+
+So, we need to add another `Next Twine Node Interaction` to the Red Platform object -- this time, the interaction should trigger the "Red platform after clicking cylinder" node.
+
+![](https://media.giphy.com/media/26xBRHCWYJZjsPdCg/giphy.gif)
+
+Now, let's add the final `Next Twine Node Interaction` interaction to the sphere. This interaction should activate the "Click the sphere" node (and it will only be triggered if the currently active node is the "Red platform after clicking cylinder" node, since that is the only parent node of "Click the sphere").
+
+**Note:** When we add these interactions for clicking objects, you can enter text in the component's prompt field. This text will show the user a prompt when they mouse over your object: "Press F to {prompt here}." So, perhaps some good prompt text would be "touch the cylinder" and "touch the sphere" for the respective interactions.
