@@ -152,3 +152,12 @@ Now, from the Prairie toolkit, add Trigger Area components to each platform. The
 The only interaction we want these Trigger Areas to trigger (in this tutorial, at least) are `Next Twine Node Interaction`s. So, we will add one of these interactions to each. For each of the planes, add one of these interactions, and for the "Next Twine Node Object" parameter in the component, drag in the node that corresponds to that location from the Story object in the Hierarchy panel (so in the "Next Twine Node Object" parameter for the green plane's `Next Twine Node Interaction`, drag the "Green Platform" node from the Story object in the Hierarchy panel).
 
 ![](https://media.giphy.com/media/l3q2Sfh2bt0iDc4vu/giphy.gif)
+
+Try playing your story now. See how it looks! Next, we'll start adding support for clicking objects and winning.
+
+## Adding the cylinder and the sphere
+There's another aspect to the story, besides stepping onto different platforms: you can click objects!
+
+So, let's add our cylinder and sphere -- the ones that the Twine story talks about. You can do this in the same way that we added Planes earlier: right click in the Hierarchy panel and add 3D objects for a cylinder and a sphere.
+
+![](https://media.giphy.com/media/l0Exj8aA6pjoy2sy4/giphy.gif)
