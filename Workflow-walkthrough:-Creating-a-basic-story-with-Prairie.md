@@ -117,3 +117,15 @@ With our planes colored, it is easy to separate them in the space. Leave the whi
 After separating the planes, create two more planes to connect all the planes to the white plane.
 
 ![](https://media.giphy.com/media/26gsfjDsdg7YA9Zwk/giphy.gif)
+
+## Adding the Interactor
+Now we'll begin incorporating components from the Prairie framework. First, we need to add a First Person Interactor. This will act as our controller when we play the game --- it will allow the user to walk through the space as a first person player. To create this, add a `FPSController` prefab from Unity's Character Standard Assets. Then, attach a `First Person Interactor` component to it.
+
+![](https://media.giphy.com/media/l0ExtOiGZbRngMYE0/giphy.gif)
+
+Make sure you position your Interactor on top of the white plane (otherwise it will fall through space forever!)
+
+![](https://media.giphy.com/media/l0Ex8JsK8UPKPOBnW/giphy.gif)
+
+
+
