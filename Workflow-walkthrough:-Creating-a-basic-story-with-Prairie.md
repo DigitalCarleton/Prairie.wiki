@@ -161,3 +161,9 @@ There's another aspect to the story, besides stepping onto different platforms: 
 So, let's add our cylinder and sphere -- the ones that the Twine story talks about. You can do this in the same way that we added Planes earlier: right click in the Hierarchy panel and add 3D objects for a cylinder and a sphere.
 
 ![](https://media.giphy.com/media/l0Exj8aA6pjoy2sy4/giphy.gif)
+
+Now, when you interact with the cylinder (**while in the "Green Platform" Twine node**), we want to activate the "Click the cylinder" Twine node. So, add a `Next Twine Node Interaction` to the cylinder object, and drag in the "Click the cylinder node" as its Next Twine Node Object.
+
+![](https://media.giphy.com/media/l3q2Fz5RKRLgBPq2A/giphy.gif)
+
+After we've clicked the cylinder, we should be able to click the sphere and enter the "victory state" (the node with the title "Click the sphere"). This node is only reachable from the "Red platform after clicking cylinder" node. So, when we're in the "Click the cylinder node", we want to enter the "Red platform after clicking cylinder" node upon entering the red platform again. Since we can only trigger `Next Twine Node Interaction`s that trigger child Twine nodes of our current Twine node, we don't have to worry about entering the red platform activating the old "Red platform" node since that node isn't a child of "Click the cylinder node".
