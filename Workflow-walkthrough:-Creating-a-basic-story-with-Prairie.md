@@ -132,6 +132,6 @@ Let's add the Twine story we created earlier to Unity. Follow our tutorial on im
 
 ![](https://media.giphy.com/media/l0Exlybx6deUAeZpK/giphy.gif)
 
-Then, go to the Unity menubar and click `Assets > Import Twine Data...`.
+Then, with the JSON file selected, go to the Unity menubar and click `Assets > Import Twine Data...`.
 
 ![](https://media.giphy.com/media/26gsl1xy1MHOpcAjC/giphy.gif)
