@@ -177,4 +177,6 @@ Now, let's add the final `Next Twine Node Interaction` interaction to the sphere
 **Note:** When we add these interactions for clicking objects, you can enter text in the component's prompt field. This text will show the user a prompt when they mouse over your object: "Press F to {prompt here}." So, perhaps some good prompt text would be "touch the cylinder" and "touch the sphere" for the respective interactions.
 
 ## The end!
-You've now reviewed some basic Prairie concepts while creating a very simple game! Try pressing Play to see what you've created.
+You've now reviewed some basic Prairie concepts while creating a very simple game! Try pressing Play to see what you've created. Here's what ours looks like:
+
+![](https://media.giphy.com/media/26xBQ1gEywKwJDRNS/giphy.gif)
