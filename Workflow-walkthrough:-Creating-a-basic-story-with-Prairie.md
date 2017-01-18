@@ -1,3 +1,8 @@
+<div align="center">
+<img src="http://i.imgur.com/OBojFwp.png" alt="A preview of what Unity will look like when you make this game." width="600px">
+</div>
+
+
 ## Introduction
 In this tutorial, we will follow the basic Prairie workflow for creating a story, from start to finish. We will begin by creating a simple story in Twine. In Unity, we will create a 3D environment in which our story will take place (we'll just use basic shapes -- no complex 3D modeling required!). Then we will tie everything together using Prairie interactions.
 
