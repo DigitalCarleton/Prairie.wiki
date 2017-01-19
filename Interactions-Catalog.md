@@ -7,7 +7,7 @@ Below is a table of all the interactions Prairie comes packaged with.
 | Component Toggle | Toggles any other Unity component in the scene | Turn on/off lights, effects, physics objects, or custom scripts | [Usage](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction) |
 | Audio | Plays an audio clip | Interactive music players or triggering sound effects | [Usage](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction) |
 | Slideshow | Plays an series of images in order | Annotate objects with real world imagery, attach primary source scans on a book object, etc. | [Usage](https://github.com/mjavaly/Prairie/wiki/Slideshow-Interactions) |
-| Annotation | Shows description historic text | Annotate objects with detailed historical information | [Usage](https://github.com/mjavaly/Prairie/wiki/Annotation-Interaction) |
+| Annotation | Shows description historic text | Annotate objects with detailed historical information **Currently under construction** | [Usage](https://github.com/mjavaly/Prairie/wiki/Annotation-Interaction) |
 | Tumble | Allows an object to be picked up | Detailed inspection of an object in your game |  |
 | Swivel | Rotates an object 90° | Interactive doors |  |
 | Debug | Prints a message to the Unity console | Testing your game |  |
