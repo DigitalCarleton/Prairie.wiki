@@ -2,11 +2,11 @@
 <img src="http://i.imgur.com/OBojFwp.png" alt="A preview of what Unity will look like when you make this game." width="600px">
 </div>
 
+### Prerequisites:
+To follow this tutorial, you need to have a blank Unity project with Prairie installed in it. To install Prairie, follow [these instructions](https://github.com/mjavaly/Prairie/wiki/Installing-Prairie-in-a-Unity-Project).
 
 ## Introduction
 In this tutorial, we will follow the basic Prairie workflow for creating a story, from start to finish. We will begin by creating a simple story in Twine. In Unity, we will create a 3D environment in which our story will take place (we'll just use basic shapes -- no complex 3D modeling required!). Then we will tie everything together using Prairie interactions.
-
-**This tutorial assumes that you are working within the Prairie repository (so that you have access to the Prairie scripts and assets). In the future, this tutorial will be adjusted to work with external directories).**
 
 ### Story overview
 The space we will create has three platforms joined by paths. The platforms each have a different color: white, green, and red. The white platform is empty, the green platform has a cylinder on it, and the red platform has a sphere on it. Our story has a linear progression that will lead to victory. Here it is:
@@ -94,8 +94,6 @@ Now, let's create our 3D space in Unity.
 
 ## Creating the space in Unity
 Begin by creating a new scene in Unity. Before we begin, note that everything in this section is from Unity's toolkit --- nothing from Prairie.
-
-**If you are working within the Prairie repository (as specified at the beginning of this tutorial), save your work into a folder called `Ignored`. This will be ignored by our repository.**
 
 In our blank scene, we want to add our three platforms, along with walkways between them. To do this, right click in the *Hierarchy* panel on the left and from the *3D Object* section, choose *Plane*. Repeat this three times to create our three planes. Name each plane according to its color (i.e. "Red platform", "Green platform", and "White platform").
 
