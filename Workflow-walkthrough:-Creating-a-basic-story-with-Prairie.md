@@ -1,5 +1,6 @@
 <div align="center">
 <img src="http://i.imgur.com/OBojFwp.png" alt="A preview of what Unity will look like when you make this game." width="600px">
+<p><i>At the end of this tutorial, you'll have a game that looks like this! </i></p>
 </div>
 
 ### Prerequisites:
