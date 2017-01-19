@@ -23,4 +23,4 @@
 * [TwineNodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes)
 
 ##### Start-to-Finish Workflow Walkthroughs
-* [Creating a basic and abstract story](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
+* [Creating a basic/abstract story](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
