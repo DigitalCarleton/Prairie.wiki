@@ -1,3 +1,5 @@
+**Currently out-of-date while the annotation system is under construction**
+
 Annotation interactions are a way to add detailed information on an object, for the player to view in game.
 
 The most basic annotations can be added simply by writing in the text box provided in the inspector.
