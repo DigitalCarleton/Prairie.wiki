@@ -6,7 +6,9 @@ Prairie relies on a few other pieces of code we are not allowed to package along
 [Instructions on how to import standard Unity assets can be found here](https://docs.unity3d.com/Manual/HOWTO-InstallStandardAssets.html).
 
 # Beta Build Installation
-Currently, there is no stable build intended for public release.
+Once you have the dependencies from the previous section installed, download the latest build on our [Releases page](https://github.com/mjavaly/Prairie/releases). In Unity, click on `Assets` in the menubar. Then from the `Import Package` submenu, click `Custom Package...` and choose the `Prairie.unitypackage` file you downloaded from the release.
+
+You now have Prairie installed in your Unity project! 
 
 # In-Dev Build Installation
 If you'd like the most up to date working copy of Prairie (which may contain bugs) for testing, you can clone/download our [repository on Github](https://github.com/mjavaly/Prairie).
