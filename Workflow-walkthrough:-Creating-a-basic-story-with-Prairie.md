@@ -3,7 +3,7 @@
 <p><i>At the end of this tutorial, you'll have a game that looks like this! </i></p>
 </div>
 
-### Prerequisites:
+#### Prerequisites:
 To follow this tutorial, you need to have a blank Unity project with Prairie installed in it. To install Prairie, follow [these instructions](https://github.com/mjavaly/Prairie/wiki/Installing-Prairie-in-a-Unity-Project).
 
 ## Introduction
