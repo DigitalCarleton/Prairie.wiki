@@ -7,7 +7,7 @@
 ##### Getting Started
 * [Unity Reference](https://github.com/mjavaly/Prairie/wiki/Unity-Reference)
 * Prairie Basics
-* [Importing Prairie](https://github.com/mjavaly/Prairie/wiki/Importing-Prairie-into-a-Unity-Project)
+* [Importing Prairie](https://github.com/mjavaly/Prairie/wiki/Installing-Prairie-into-a-Unity-Project)
 
 ##### Interactions
 * [Interactions Overview](https://github.com/mjavaly/Prairie/wiki/Interactions-Overview)
