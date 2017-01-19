@@ -2,8 +2,6 @@
 
 [Wiki Home](https://github.com/mjavaly/Prairie/wiki)
 
-[A start-to-finish walkthrough of the Prairie workflow](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
-
 ##### Getting Started
 * [Unity Reference](https://github.com/mjavaly/Prairie/wiki/Unity-Reference)
 * Prairie Basics
@@ -23,3 +21,6 @@
 * [Exporting Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON)
 * [Importing Twine JSON into Unity](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie)
 * [TwineNodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes)
+
+##### Start-to-Finish Workflow Walkthroughs
+* [Creating a basic and abstract story](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
