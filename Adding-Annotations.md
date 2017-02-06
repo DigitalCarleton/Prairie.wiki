@@ -5,8 +5,12 @@ First you will have to choose which type of annotation to create.
 ##Summary Annotations
 In the _Annotation Type_ menu, choose 'Summary Annotation.' A text box will appear where a brief summary describing the object can be written. This summary is limited to 250 characters.
 
+![Summary Annotation](http://i.imgur.com/05mjuhs.png)
+
 ##Area Annotations
 In the _Annotation Type_ menu, choose 'Area Annotation.' If the game object does not have does not have a [collider](https://docs.unity3d.com/Manual/CollidersOverview.html) attached to it, with [isTrigger](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers) set to true, a warning and option to set isTrigger will appear. This is required for area annotations to work.
+
+![Set isTrigger](https://media.giphy.com/media/l3q2zztWK6WT4e8ec/source.gif)
 
 Once that is complete you can enter in a short name for the annotation, which is what will appear in the 'annotation menu' when the game is played.
 
@@ -18,6 +22,8 @@ This is useful if you want a brief description of an object, but don't have need
 
 ### Import Text File
 After selecting 'Import Text File' form the _Import Method_ menu, click the _Select File_ button to open a file explorer, and then navigate to and select the **.txt** file you wish to import. 
+
+![Import from file](http://i.imgur.com/ie7JEvJ.png)
 
 Once you have imported a file, you can see and edit it under the 'Write in Inspector' tab. _Any changes made in the Write in Inspector' tab will not be reflected in the original file, unless the 'save to text file' utility is used._
 
