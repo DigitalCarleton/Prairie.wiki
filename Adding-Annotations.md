@@ -1,4 +1,4 @@
-Annotations can be added to a game object by searching 'annotation' in the [component](https://docs.unity3d.com/Manual/Components.html)menu. 
+Annotations can be added to a game object by searching 'annotation' in the [component](https://docs.unity3d.com/Manual/Components.html) menu. 
 
 First you will have to choose which type of annotation to create.
 
@@ -11,7 +11,7 @@ In the _Annotation Type_ menu, choose 'Area Annotation.' If the game object does
 Once that is complete you can enter in a short name for the annotation, which is what will appear in the 'annotation menu' when the game is played.
 
 ## Writing the Full Annotation
-When writing the full annotation (this is the pop-up that appears once the player interacts with an annotation, and is the same no matter what type of annotation is chosen), there are three options to choose from: 'no full annotation', 'import from text file', and 'write in inspector.' 
+When writing the full annotation (this is the pop-up that appears once the player interacts with an annotation, and is the same no matter what type of annotation is chosen), there are three options to choose from: 'no full annotation', 'import from text file', and 'write in inspector.' For more information on how to format text, and the use of richtext, for annotations, see (insert link to doc here).
 
 ### No Full Annotation
 This is useful if you want a brief description of an object, but don't have need for a large block of text. It works best with summary annotations. If switching from one of the other formats, all changes made to the full annotation will be lost upon switching to this.
@@ -26,12 +26,12 @@ If images are included, check the box next to 'Include Images' and choose whethe
 **NOTE: The text file and images must all be within the _Assets_ folder of your project.**
 
 ### Write in Inspector 
-
-
-
-
-#Adding an Annotation
-
-![Demo of annotation](http://i.giphy.com/26xBHeeblRx4xLETS.gif)
+After choosing 'Write in Inspector', A large text input area will appear. If you have already imported a file, the text from that file will appear in this area. There is a check-box above this area that allows you to switch modes between displaying a richtext preview (how the text will look in the end, excluding images), and a plain-text mode. It is suggested to make any edits in plain-text mode, as the editor in richtext mode can be difficult to work with, but useful for previewing formatting.
 
 ![richtext preview](https://media.giphy.com/media/26xBAnVjMZpGRtvzy/source.gif)
+
+Below the text-box, there is a 'Save to text file' button. This allows for any text in the text-area to be saved to a text file. Any changes made to the text of a previously imported file will not be reflected back to that file unless saved through this function.
+
+If images are included, check the 'Include Images' box, and choose what folder they are in. If a file has been imported, or an image folder has already been selected in 'Import Text File,' this will default to that location.
+
+
