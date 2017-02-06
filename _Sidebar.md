@@ -14,7 +14,7 @@
 
 ##### Annotations
 * [Annotations Overview](https://github.com/mjavaly/Prairie/wiki/Annotations-Overview)
-* [Adding Annotation Interactions](https://github.com/mjavaly/Prairie/wiki/Adding-Annotationsn)
+* [Adding Annotation Interactions](https://github.com/mjavaly/Prairie/wiki/Adding-Annotations)
 * Formatting Annotations
 
 ##### Working with Twine
