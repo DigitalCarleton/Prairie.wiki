@@ -4,7 +4,7 @@
 
 ##### Getting Started
 * [Unity Reference](https://github.com/mjavaly/Prairie/wiki/Unity-Reference)
-* Prairie Basics
+* [Prairie Basics](https://github.com/mjavaly/Prairie/wiki/Prairie-Basics)
 * [Installing Prairie](https://github.com/mjavaly/Prairie/wiki/Installing-Prairie-in-a-Unity-Project)
 
 ##### Interactions
