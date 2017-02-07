@@ -26,4 +26,4 @@ The node's children are shown in the sample node before inside of the brackets. 
 
 When Twine is used by itself, The information and formatting of the body of the Twine nodes drive the story forward.
 
-[After importing a twine story into Prairie](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie), the Twine nodes are invisible, yet play a much more influential role within the story. For more information on Twine nodes in Prairie, please visit [TwineNodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes).
+[After importing a twine story into Prairie](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie), the Twine nodes are invisible, yet play a much more influential role within the story. For more information on Twine nodes in Prairie, please visit [Twine Nodes](https://github.com/mjavaly/Prairie/wiki/Twine-Nodes).
