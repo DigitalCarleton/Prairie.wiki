@@ -15,19 +15,10 @@ To add this format, go to your Twine web interface and click *Formats* in the ri
 ## Exporting a Twine story to JSON
 Open a Twine story you'd like to use in Prairie. Now, before moving forward, double check that this story is set to export in the JSON format! To do so, click the upward-pointing arrow to the right of the story name in the bottom bar. In the menu that pops up, select *Change Story Format*. Then ensure that *TwineJson* is selected as your story format.
 
-![How to ensure that TwineJson is your story format](https://media.giphy.com/media/3o7TKUTL8AOWtXBcyI/giphy.gif)
+[![](https://fat.gfycat.com/GenerousHotInchworm.gif)](https://gfycat.com/GenerousHotInchworm)
 
-Now, with this format selected for your story, simply press **Play.** This will open a new page that will allow you to download two files for your story. Make sure you tell your browser to *Allow* multiple downloads from the page (otherwise you will only download one of the two files).
+Now, with this format selected for your story, simply press **Play.** This will generate the JSON for your story and display it in a new tab. In that tab, select all the text by pressing *Control A* (PC) or *Command A* (Mac) on your keyboard. Then copy the text, as shown below. You will later paste this text into Unity through Prairie.
 
-![Dowloading the story as JSON](https://media.giphy.com/media/l0HlCeyED60tHwlri/giphy.gif)
+[![](https://fat.gfycat.com/ColorlessGenerousBengaltiger.gif)](https://gfycat.com/ColorlessGenerousBengaltiger)
 
-## Important: Use the *plain* file!
-The JSON export gave you two files: a *plain* file and a *hierarchical* file. The plain file has *plain* at the beginning of its filename and the hierarchical file has *hierarchical* at the beginning.
-
-It is important that you use the **plain** file when importing your story into Prairie.
-
-
-***
-
-#### What next?
-Click [here](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie) to read about importing your Twine story JSON file into Unity with Prairie!
+With that JSON copied into your clipboard, move on to the [next tutorial](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie) to see how to add it to Prairie!
