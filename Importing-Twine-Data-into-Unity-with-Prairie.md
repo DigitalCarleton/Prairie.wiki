@@ -1,4 +1,4 @@
-**Prereq:** *Before getting started with this tutorial, you'll need a Twine story exported into the JSON format. To do that, read our tutorial on [Exporting Data from Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON).*
+**Prereq:** *Before getting started with this tutorial, you'll need a Twine story exported into the JSON format copied into your clipboard. To do that, read our tutorial on [Exporting Data from Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON).*
 
 ***
 
