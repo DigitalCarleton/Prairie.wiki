@@ -10,6 +10,6 @@ An interaction occurs when an `Interactor` meets an object with one or more `Int
 
 Prairie provides a player prefab that you can drag-and-drop into your scene, which is already set up to move about the world and interact with the objects in your scene.
 
-> Note: If you choose to use your own player setup, you'll need to add the `Interactor` component to the player.
+> Note: If you choose to use your own player setup, you'll need to add the `Interactor` component to the player. This component is required in order to let the player object recognize interactions.
 
 All you need to do to give an object an interaction is [snap on an interactive component](https://github.com/mjavaly/Prairie/wiki/Adding-interactions).
