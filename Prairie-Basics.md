@@ -1,0 +1,1 @@
+Prairie is a framework within Unity that allows a user to create interactive simulations.
