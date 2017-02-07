@@ -5,11 +5,12 @@ In this tutorial, we'll show you
 * how to use that format to export your data from the Twine web interface
 
 ## Installing the JSON format in Twine
-In order to export your data to JSON, you need to add a JSON formatter to Twine. We'll use Cauli's [TwineJson](https://github.com/cauli/TwineJson) formatter. 
+In order to export your data to JSON, you need to add a JSON formatter to Twine. We'll use lazerwalker's [Twison](https://github.com/lazerwalker/twison) formatter. 
 
-To add this format, go to your Twine web interface and click *Formats* in the right-hand sidebar. In the screen that pops up, select the *Add a New Format* tab and paste in "https://cau.li/TwineJson/format.js". Then, back in the *Story Formats* tab, click the Star button if you want to export to this format by default.
+To add this format, go to your Twine web interface and click *Formats* in the right-hand sidebar. In the screen that pops up, select the *Add a New Format* tab and paste in `http://lazerwalker.com/twison/format.js`. Then, back in the *Story Formats* tab, click the Star button if you want to export to this format by default.
 
-![How to add the TwineJson format to Twine](https://media.giphy.com/media/l4JySgcP5EkcpGEaQ/giphy.gif)
+
+[![](https://fat.gfycat.com/ConfusedFoolhardyIvorybackedwoodswallow.gif)](https://gfycat.com/ConfusedFoolhardyIvorybackedwoodswallow)
 
 ## Exporting a Twine story to JSON
 Open a Twine story you'd like to use in Prairie. Now, before moving forward, double check that this story is set to export in the JSON format! To do so, click the upward-pointing arrow to the right of the story name in the bottom bar. In the menu that pops up, select *Change Story Format*. Then ensure that *TwineJson* is selected as your story format.
