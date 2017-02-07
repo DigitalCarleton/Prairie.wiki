@@ -1,5 +1,5 @@
-**TODO** Write and link to article on adding `Associated Twine Nodes` component.
-**TODO** Images for decision nodes.
+* **TODO** Write and link to article on adding `Associated Twine Nodes` component.
+* **TODO** Images for decision nodes.
 
 
 Once Twine is [imported into Unity](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie), a Twine graph is stored as an asset named after your Twine story (so if your story was named "Life at the Workhouse", the asset will be named "Life at the Workhouse - Twine" in Unity). 
