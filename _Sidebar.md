@@ -21,7 +21,7 @@
 * [Twine Overview](https://github.com/mjavaly/Prairie/wiki/Twine-Overview)
 * [Exporting Twine to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON)
 * [Importing Twine JSON into Unity](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie)
-* [TwineNodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes)
+* [Twine Nodes](https://github.com/mjavaly/Prairie/wiki/TwineNodes)
 
 ##### Start-to-Finish Workflow Walkthroughs
 * [Creating a basic/abstract game](https://github.com/mjavaly/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie)
