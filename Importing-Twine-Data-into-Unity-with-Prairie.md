@@ -2,14 +2,13 @@
 
 ***
 
-## Adding your Twine export to Unity as an asset
-To import your Twine Data into Unity with Prairie, you must first add the *plain* JSON export of your story to your Project as an asset. To do this, simply drag the JSON file into the assets section of your Unity workspace.
+## Importing your Twine story JSON into Unity through Prairie
+Recall from the [last tutorial](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON) that you've got the story's JSON code copied to your clipboard, like so:
 
-![Adding your Twine JSON export to Unity](https://media.giphy.com/media/3oz8xwD84GIPWFV1fi/giphy.gif)
+[![](https://fat.gfycat.com/ColorlessGenerousBengaltiger.gif)](https://gfycat.com/ColorlessGenerousBengaltiger)
 
-## Importing your Twine story asset through Prairie
-To create a story object from your Twine story using Prairie, highlight the JSON file asset. Then in the menu bar, choose `Assets > Import Twine Data...`.
+To import your Twine Data into Unity with Prairie, go to the menu bar and choose `Assets > Import Twine Data...`. With the importer window open, click the *Paste from clipboard* button to fill the JSON text field with your story's JSON code. Below that text box, you'll see another button for choosing where your Twine story "prefab" will go (don't worry about what a prefab is right now -- just know that it is how your story is imported). By default, your story will go into the `Assets` folder, but you can select another directory if you'd like.
 
-![Importing Twine Data through Prairie](https://media.giphy.com/media/l0MYRV5uuEtK68hS8/giphy.gif)
+[![](https://fat.gfycat.com/ForsakenMarvelousGelada.gif)](https://gfycat.com/ForsakenMarvelousGelada)
 
-**Note:** You can also choose the `Import Twine Data...` menu option without a file selected. You will then have to select the file using a file chooser. The file you select **must** be an asset that you have imported into Unity!
+Your story is now imported into Unity as a prefab! Nice work!
