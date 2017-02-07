@@ -2,7 +2,7 @@
 
 In Prairie, an _Interaction_ is a any action your player can take by selecting an object in the environment. Prairie provides a rich set of interactive components for lots of uses, such as creating doors, rotatable objects, books, light switches, and more.
 
-An interaction occurs when an "Interactor" meets an object with one or more "Interactions" attached to it. Interactors are typically your game's player (e.g. a Unity FirstPersonController) with the "Interactor" component attached. When the player is facing and near an interactive object, clicking the object will trigger all the interactions on the object. In addition to click-based interactions, there are also area-based interactions -- these will trigger when the player enters an area designated by you.
+An interaction occurs when an "Interactor" meets an object with one or more "Interactions" attached to it. Interactors are typically your game's player (e.g. a Unity FirstPersonController) with the "Interactor" component attached. When the player is facing and near an interactive object, clicking the object will trigger all the interactions on the object. In addition to click-based interactions, you can also set an objects interactions to trigger when the player enters an area designated by you (e.g. when you walk into a room, the lights will automatically turn on).
 
 [All built-in Interactions](https://github.com/mjavaly/Prairie/wiki/Interactions-Catalog)
 
