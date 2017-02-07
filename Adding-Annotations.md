@@ -15,7 +15,7 @@ In the _Annotation Type_ menu, choose 'Area Annotation.' If the game object does
 Once that is complete you can enter in a short name for the annotation, which is what will appear in the 'annotation menu' when the game is played.
 
 ## Writing the Full Annotation
-When writing the full annotation (this is the pop-up that appears once the player interacts with an annotation, and is the same no matter what type of annotation is chosen), there are three options to choose from: 'no full annotation', 'import from text file', and 'write in inspector.' For more information on how to format text, and the use of richtext, for annotations, see (insert link to doc here).
+When writing the full annotation (this is the pop-up that appears once the player interacts with an annotation, and is the same no matter what type of annotation is chosen), there are three options to choose from: 'no full annotation', 'import from text file', and 'write in inspector.' For more information on how to format text, and the use of richtext, for annotations, see [here](https://github.com/mjavaly/Prairie/wiki/Formatting-Annotation-Text).
 
 ### No Full Annotation
 This is useful if you want a brief description of an object, but don't have need for a large block of text. It works best with summary annotations. If switching from one of the other formats, all changes made to the full annotation will be lost upon switching to this.
