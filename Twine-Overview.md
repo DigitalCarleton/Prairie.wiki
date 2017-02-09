@@ -1,6 +1,6 @@
 [Twine](http://twinery.org/) is an open-source online tool for creating interactive event-based stories.  Within the context of Prairie, Twine stories allow you to plan and visualize the story that you would like to tell separate from the Unity framework.  This means that you can allow your imagination to run wild as you design and create your story, and then use Prairie and Unity to bring your imagined story into being.
 
-On the [Twine Wiki](http://twinery.org/wiki/), you can find many tutorials and a lot of great documentation, but below will be a quick overview on how to use Twine.
+On the [Twine Wiki](http://twinery.org/wiki/), you can find many tutorials and a lot of great documentation, but below we've provided a quick overview on how to use Twine.
 
 ## Twine Story Structure
 
