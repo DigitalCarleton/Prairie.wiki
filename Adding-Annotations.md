@@ -10,7 +10,7 @@ In the _Annotation Type_ menu, choose 'Summary Annotation.' A text box will appe
 ##Area Annotations
 In the _Annotation Type_ menu, choose 'Area Annotation.' If the game object does not have does not have a [collider](https://docs.unity3d.com/Manual/CollidersOverview.html) attached to it, with [isTrigger](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers) set to true, a warning and option to set isTrigger will appear. This is required for area annotations to work.
 
-![Set isTrigger](https://media.giphy.com/media/l3q2zztWK6WT4e8ec/source.gif)
+![Set isTrigger](http://i.giphy.com/26xBOrRkjTXAnfRio.gif)
 
 Once that is complete you can enter in a short name for the annotation, which is what will appear in the 'annotation menu' when the game is played.
 
