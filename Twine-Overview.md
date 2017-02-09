@@ -6,7 +6,7 @@ On the [Twine Wiki](http://twinery.org/wiki/), you can find many tutorials and a
 
 Twine consists of multiple nodes that represent the different events that can occur in your story, connected by a series of arrows that dictate where the story will go when certain decisions are made.  In the sample story below, we see a set of nodes with titles that describe the locations in which the events take place, or the events themselves ("The Bedroom" takes place in the bedroom, and "Go to Comps Meeting" means that this node is when you go to your comps meeting).
 
-It is worth noting that the names of the nodes are the options that appear in the parent node.  For example, when you are in the bedroom, you have the options to either "Get Out of Bed" or "Go Back to Sleep".  These are descriptive options that give you the options of what you might want to do, and are the titles of the child nodes so that the parent node properly directs to the proper child node when an option is clicked.
+It is worth noting that the names of the nodes are the options that appear in the parent node.  For example, when you are in the bedroom, you have the options to either "Get Out of Bed" or "Go Back to Sleep".  These are descriptive options that give you the options of what you might want to do, and are the titles of the child nodes so that the parent node directs to the proper child node when an option is clicked.
 
 ![A Sample Twine Story](http://i.imgur.com/UTwx48G.png)
 
