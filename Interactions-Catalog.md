@@ -2,7 +2,7 @@ Prairie comes built-in with a bunch of interactions. Each interaction has a spec
 
 Below is a table of all the interactions Prairie comes packaged with.
 
-| Name | Action | Uses | |
+| Name | Action | Uses |
 |---|---|---|---|
 | [Component Toggle](https://github.com/mjavaly/Prairie/wiki/Component-Toggle-Interaction) | Toggles any other Unity component in the scene | Turn on/off lights, effects, physics objects, or custom scripts |
 | [Audio](https://github.com/mjavaly/Prairie/wiki/Audio-Interaction) | Plays an audio clip | Interactive music players or triggering sound effects |
