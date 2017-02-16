@@ -126,14 +126,16 @@ After separating the planes, create two more planes to connect all the planes to
 
 [![](https://thumbs.gfycat.com/UnacceptableNarrowAmazondolphin-size_restricted.gif)](https://gfycat.com/UnacceptableNarrowAmazondolphin)
 
-## Adding the Interactor
-Now we'll begin incorporating components from the Prairie framework. First, we need to add a First Person Interactor. This will act as our controller when we play the game --- it will allow the user to walk through the space as a first person player. To create this, add a `FPSController` prefab from Unity's Character Standard Assets. Then, attach a `First Person Interactor` component to it.
+## Adding the Prairie Player
+Now we'll begin incorporating components from the Prairie framework.
 
-![](https://media.giphy.com/media/l0ExtOiGZbRngMYE0/giphy.gif)
+First, we need to add a player object to the game! This will act as our controller when we play the game --- it will allow the user to walk through the space as a first person player. Unity includes a prefabricated "First Person Player" in its package of Standard Assets. However, Prairie has its own version of this player, modified so that it can interact with Prairie components. To add the Prairie Player to your game, go to the *Project* tab of your Unity window to see your assets. In the search bar, search for "Prairie Player" to find the prefab. Drag this into your scene, and make sure to position the player so that it falls onto one of the platforms (otherwise it will fall through space forever!).
 
-Make sure you position your Interactor on top of the white plane (otherwise it will fall through space forever!)
+[![](https://thumbs.gfycat.com/ComfortableOrneryDwarfrabbit-size_restricted.gif)](https://gfycat.com/ComfortableOrneryDwarfrabbit)
 
-![](https://media.giphy.com/media/l0Ex8JsK8UPKPOBnW/giphy.gif)
+After adding your player object, try playing your game. You should now have a player that you can use to walk around your world! If you aren't on one of your platforms, make sure you positioned your Player properly in the scene.
+
+[![](https://thumbs.gfycat.com/NastyMenacingBellfrog-size_restricted.gif)](https://gfycat.com/NastyMenacingBellfrog)
 
 ### Exporting the story from Twine to JSON
 Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
