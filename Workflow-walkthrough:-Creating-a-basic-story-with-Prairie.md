@@ -137,14 +137,12 @@ After adding your player object, try playing your game. You should now have a pl
 
 [![](https://thumbs.gfycat.com/NastyMenacingBellfrog-size_restricted.gif)](https://gfycat.com/NastyMenacingBellfrog)
 
-### Exporting the story from Twine to JSON
-Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
+Now it's time to add a narrative (using our Twine story from earlier)!
 
-Now, let's create our 3D space in Unity.
 ## Adding the Twine story to Unity
-Let's add the Twine story we created earlier to Unity. Follow our tutorial on importing a Twine story into your project [here](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). Essentially, you need to drag the JSON file into your project directory in Unity.
+Let's add the Twine story we created earlier to Unity. Follow our tutorials on [exporting a Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON) and then [importing the story into your project](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). After following those tutorials (most importantly, after installing the Twison export format), here's what the process looks like in this case:
 
-![](https://media.giphy.com/media/l0Exlybx6deUAeZpK/giphy.gif)
+[![](https://thumbs.gfycat.com/WeakImperfectHusky-size_restricted.gif)](https://gfycat.com/WeakImperfectHusky)
 
 Then, with the JSON file selected, go to the Unity menubar and click `Assets > Import Twine Data...`.
 
