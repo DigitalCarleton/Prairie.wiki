@@ -93,7 +93,7 @@ You win!
 
 Here's a clip to demonstrate how to make a story out of nodes/passages in Twine.
 
-[![](https://giant.gfycat.com/HastyFeistyBobcat.gif)](https://gfycat.com/HastyFeistyBobcat)
+[![](https://thumbs.gfycat.com/HastyFeistyBobcat-size_restricted.gif)](https://gfycat.com/HastyFeistyBobcat)
 
 Now, we'll leave Twine for a bit and go set up our game in Unity. We'll come back to Twine later, when we import the story into our Unity game.
 
