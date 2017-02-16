@@ -180,9 +180,11 @@ After we've clicked the cylinder, we should be able to click the sphere and ente
 
 [![](https://thumbs.gfycat.com/UnfortunateMellowFugu-size_restricted.gif)](https://gfycat.com/UnfortunateMellowFugu)
 
-**Note:** When we add these interactions for clicking objects, you can enter text in the component's prompt field. This text will show the user a prompt when they mouse over your object: "Press F to {prompt here}." So, perhaps some good prompt text would be "touch the cylinder" and "touch the sphere" for the respective interactions.
+When we added these `Associated Twine Nodes` components, you may have noticed that another component, called `Prompt` also showed up. The `Prompt` component displays text on the player's screen to tell them what will happen when they click on the item. Let's edit those prompts to be more informative about what happens when the user clicks the cylinder and the sphere (we'll just make them say "Click the sphere" and "Click the cylinder").
+
+[![](https://thumbs.gfycat.com/TediousBlondDartfrog-size_restricted.gif)](https://gfycat.com/TediousBlondDartfrog)
 
 ## The end!
 You've now reviewed some basic Prairie concepts while creating a very simple game! Try pressing Play to see what you've created. Here's what ours looks like:
 
-![](https://media.giphy.com/media/26xBQ1gEywKwJDRNS/giphy.gif)
+[![](https://thumbs.gfycat.com/ConsiderateGloriousIchthyosaurs-size_restricted.gif)](https://gfycat.com/ConsiderateGloriousIchthyosaurs)
