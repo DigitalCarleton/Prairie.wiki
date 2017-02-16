@@ -149,23 +149,17 @@ After following those tutorials (most importantly, after installing the Twison e
 ## Link Twine nodes with their appropriate location/action
 When you're on the white platform, you want the `White platform` Twine node to be active. When you're on the red platform after clicking the cylinder, you want the `Red platform after clicking cylinder` node to be active. So, we need to associate each Twine node with the appropriate location.
 
-To establish these location-based Twine interactions, we first need to add Box Colliders to each plane. These box colliders will let the game know when a player has entered (i.e. collided with) one of the platforms. We add box colliders by selecting each platform and then, in the Inspector panel, choosing to add a Box Collider component. Make sure to check the *Is Trigger* box, since we want these colliders to *trigger* our Twine story. Also, make sure to adjust the collider range by clicking *Edit Collider*. See below for an example.
+To establish these location-based Twine interactions, we first need to add Box Colliders to each plane. These box colliders will let the game know when a player has entered (i.e. collided with) one of the platforms. We add box colliders by selecting each platform and then, in the Inspector panel, choosing to add a Box Collider component. Make sure to check the *Is Trigger* box, since we want these colliders to *trigger* our Twine story. Also, make sure to adjust the collider range by clicking *Edit Collider* (this sets the area that will trigger the interaction upon the player's entrance). See below for an example.
 
 [![](https://thumbs.gfycat.com/SpiffyDefinitiveEmperorshrimp-size_restricted.gif)](https://gfycat.com/SpiffyDefinitiveEmperorshrimp)
 
-Let's handle the simplest Twine node interactions first -- the location-based ones. To do so, first add Unity Box Colliders to all of the platforms, and drag the collider to occupy the space you want to be triggered upon a player's entrance. Then, **click the Is Trigger checkbox in the component GUI**.
+In this game, we want the box colliders to activate the appropriate Twine Node (based on what node is currently active). Thus, we want to associate Twine nodes to their corresponding platforms. We do this using an `Associated Twine Nodes` component. So, we will add one of these to each platform (shown below). 
 
-![](https://media.giphy.com/media/l3q2GP8ejp8RRCew8/giphy.gif)
+If you've named your platforms and Twine nodes the same way as we have in this tutorial, the `Associated Twine Nodes` will automatically fill in the first associated Twine node field with the Twine node with the same name as the game object you're adding the component to.
 
-**NOTE: These GIFs do not show the Is Trigger GUI checkbox being checked, but that is a necessary step!**
+[![](https://thumbs.gfycat.com/LivelySpiritedBull-size_restricted.gif)](https://gfycat.com/LivelySpiritedBull)
 
-Now, from the Prairie toolkit, add Trigger Area components to each platform. These Trigger Area components will be activated when the box collider is entered, and they will trigger any interactions attached to the planes.
-
-![](https://media.giphy.com/media/l0Ex7gnssxc1Tlnag/giphy.gif)
-
-In this tutorial, the only interaction we want these `Trigger Areas` to trigger are `Next Twine Node Interaction`s. So, we will add one of these interactions to each. For each of the planes, add one of these interactions, and for the "Next Twine Node Object" parameter in the component, drag in the node that corresponds to that location from the Story object in the Hierarchy panel (so in the "Next Twine Node Object" parameter for the green plane's `Next Twine Node Interaction`, drag the "Green Platform" node from the Story object in the Hierarchy panel).
-
-![](https://media.giphy.com/media/l3q2Sfh2bt0iDc4vu/giphy.gif)
+**Note:** we also want to associate the Twine node called "Red platform after clicking cylinder" with the red platform, because that Twine node will be activated when we walk onto the red platform *if we're coming from the "Click the cylinder" node* (it won't be triggered when we come from the "White platform" node, since our Twine node doesn't have that as a possible story path!).
 
 Try playing your story now. See how it looks! Next, we'll start adding support for clicking objects and winning.
 
