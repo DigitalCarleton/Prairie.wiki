@@ -21,7 +21,7 @@ The space we will create has three platforms joined by paths. The platforms each
 Creating this basic story will help give you a good sense of how to piece together a story with Prairie. Let's begin!
 
 ## Creating our story in Twine
-Go to [Twine](http://twinery.org/2/) and create a new story. Our story will have 6 nodes:
+Go to [Twine](http://twinery.org/2/) and create a new story. Our story will have 6 nodes (a.k.a passages):
 * A node for when the player is on the white platform
   * From the white platform, you can go to the green platform or the red platform
 * A node for when the player is on the green platform
@@ -38,56 +38,60 @@ The following image shows what the story looks like in Twine (don't worry if you
 
 ![The story, laid out in Twine](http://i.imgur.com/6hZDiBG.png)
 
-Now we will give the text for the individual nodes. Create these nodes in your own Twine story to match the story we're using in this tutorial. **Note:** each node is separated by `---`. The first line in each node is the title of the node, and the indented portions are the node bodies. Create a new node for each of these nodes, using the title and body (which includes the links written in brackets `[[like this]]`).
+Now we will give the text for the individual nodes. Create these nodes in your own Twine story to match the story we're using in this tutorial. **Note:** each node is separated by `---`. The first line in each node is the title of the node, and the rest of each block is the node body text (which includes the links written in brackets `[[like this]]` to indicate what nodes come next).
+
+*In case you're not sure how to create a Twine story, we will show a clip of what it looks like to create some of these nodes next (keep scrolling!)*.
 
 ```
 White platform
 
-     Legend has it that clicking the cylinder will allow you to click the magical sphere and win!
+Legend has it that clicking the cylinder will allow you to click the magical sphere and win!
 
-     [[Green platform]]
-     [[Red platform]]
+[[Green platform]]
+[[Red platform]]
 
 ---
 
 Green platform
 
-     Maybe you should click the cylinder...
+Maybe you should click the cylinder...
 
-     [[Click the cylinder]]
-     [[White platform]] 
+[[Click the cylinder]]
+[[White platform]] 
 
 ---
 
 Red platform
 
-     Welcome to the red platform. Not much to do here yet...
+Welcome to the red platform. Not much to do here yet...
 
-     [[White platform]] 
+[[White platform]] 
 
 ---
 
 Click the cylinder
 
-     You've touched the cylinder. The sphere has been unlocked!
+You've touched the cylinder. The sphere has been unlocked!
 
-     [[Red platform after clicking cylinder]]
+[[Red platform after clicking cylinder]]
 
 ---
 
 Red platform after clicking cylinder
 
-     The sphere beckons...
+The sphere beckons...
 
-     [[Click the sphere]]
+[[Click the sphere]]
 
 ---
 
 Click the sphere
 
-     You win!
+You win!
 
 ```
+
+Here's a clip to demonstrate how to make a story out of nodes/passages in Twine.
 
 Now, we'll leave Twine for a bit and go set up our game in Unity. We'll come back to Twine later, when we import the story into our Unity game.
 
