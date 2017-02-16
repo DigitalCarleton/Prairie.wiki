@@ -12,10 +12,11 @@ In this tutorial, we will follow the basic Prairie workflow for creating a story
 ### Story overview
 The space we will create has three platforms joined by paths. The platforms each have a different color: white, green, and red. The white platform is empty, the green platform has a cylinder on it, and the red platform has a sphere on it. Our story has a linear progression that will lead to victory. Here it is:
 
-1. Go to the green platform.
-2. Click the cylinder.
-3. Move to the red platform.
-4. Click the sphere!
+1. Begin on the white platform.
+2. Go to the green platform.
+3. Click the cylinder.
+4. Move to the red platform.
+5. Click the sphere!
 
 Creating this basic story will help give you a good sense of how to piece together a story with Prairie. Let's begin!
 
