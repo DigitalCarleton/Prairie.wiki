@@ -140,16 +140,18 @@ After adding your player object, try playing your game. You should now have a pl
 Now it's time to add a narrative (using our Twine story from earlier)!
 
 ## Adding the Twine story to Unity
-Let's add the Twine story we created earlier to Unity. Follow our tutorials on [exporting a Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON) and then [importing the story into your project](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). After following those tutorials (most importantly, after installing the Twison export format), here's what the process looks like in this case:
+Let's add the Twine story we created earlier to Unity. Follow our tutorials on [exporting a Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON) and then [importing the story into your project](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). Once your Twine story prefab is created, drag it into your game (into the Hierarchy panel).
+
+After following those tutorials (most importantly, after installing the Twison export format), here's what the process looks like in this case:
 
 [![](https://thumbs.gfycat.com/WeakImperfectHusky-size_restricted.gif)](https://gfycat.com/WeakImperfectHusky)
 
-Then, with the JSON file selected, go to the Unity menubar and click `Assets > Import Twine Data...`.
-
-![](https://media.giphy.com/media/l3q2wohZifCx6y7vO/giphy.gif)
-
 ## Link Twine nodes with their appropriate location/action
-When you're on the white platform, you want the `White platform` Twine node to be active. When you're on the red platform after clicking the cylinder, you want the `Red platform after clicking cylinder` node to be active. To make these things happen, we need to give those platforms a `Trigger Area` component, which will trigger a `Next Twine Node Interaction` when you enter those spaces.
+When you're on the white platform, you want the `White platform` Twine node to be active. When you're on the red platform after clicking the cylinder, you want the `Red platform after clicking cylinder` node to be active. So, we need to associate each Twine node with the appropriate location.
+
+To establish these location-based Twine interactions, we first need to add Box Colliders to each plane. These box colliders will let the game know when a player has entered (i.e. collided with) one of the platforms. We add box colliders by selecting each platform and then, in the Inspector panel, choosing to add a Box Collider component. Make sure to check the *Is Trigger* box, since we want these colliders to *trigger* our Twine story. Also, make sure to adjust the collider range by clicking *Edit Collider*. See below for an example.
+
+[![](https://thumbs.gfycat.com/SpiffyDefinitiveEmperorshrimp-size_restricted.gif)](https://gfycat.com/SpiffyDefinitiveEmperorshrimp)
 
 Let's handle the simplest Twine node interactions first -- the location-based ones. To do so, first add Unity Box Colliders to all of the platforms, and drag the collider to occupy the space you want to be triggered upon a player's entrance. Then, **click the Is Trigger checkbox in the component GUI**.
 
