@@ -34,11 +34,11 @@ Go to [Twine](http://twinery.org/2/) and create a new story. Our story will have
   * After clicking the cylinder and going to the red platform, you can click the sphere
 * A final node for when the player has clicked the sphere after clicking the cylinder (this is the "victory state")
 
-Here is what the story looks like in Twine.
+The following image shows what the story looks like in Twine (don't worry if your Twine setup looks slightly different -- this is just meant to give you an idea of the story structure). Below the image, we will write the text that you can copy-and-paste into Twine to create each node.
 
-![The story, laid out in Twine](http://i.imgur.com/kMsAEoU.png)
+![The story, laid out in Twine](http://i.imgur.com/6hZDiBG.png)
 
-And here are the individual nodes. Create these nodes in your own Twine story to match the story we're using in this tutorial. **Note:** each node is separated by `---`. The first line in each node is the title of the node, and the indented portions are the node bodies.
+Now we will give the text for the individual nodes. Create these nodes in your own Twine story to match the story we're using in this tutorial. **Note:** each node is separated by `---`. The first line in each node is the title of the node, and the indented portions are the node bodies. Create a new node for each of these nodes, using the title and body (which includes the links written in brackets `[[like this]]`).
 
 ```
 White platform
@@ -89,13 +89,10 @@ Click the sphere
 
 ```
 
-### Exporting the story from Twine to JSON
-Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
-
-Now, let's create our 3D space in Unity.
+Now, we'll leave Twine for a bit and go set up our game in Unity. We'll come back to Twine later, when we import the story into our Unity game.
 
 ## Creating the space in Unity
-Begin by creating a new scene in Unity. Before we begin, note that everything in this section is from Unity's toolkit --- nothing from Prairie.
+Begin by creating a new scene in Unity. Before we begin, note that everything in this section is from Unity's toolkit --- none of the features in this section use anything from the Prairie package.
 
 In our blank scene, we want to add our three platforms, along with walkways between them. To do this, right click in the *Hierarchy* panel on the left and from the *3D Object* section, choose *Plane*. Repeat this three times to create our three planes. Name each plane according to its color (i.e. "Red platform", "Green platform", and "White platform").
 
@@ -132,6 +129,10 @@ Make sure you position your Interactor on top of the white plane (otherwise it w
 
 ![](https://media.giphy.com/media/l0Ex8JsK8UPKPOBnW/giphy.gif)
 
+### Exporting the story from Twine to JSON
+Follow our tutorial for [exporting your Twine story to JSON](https://github.com/mjavaly/Prairie/wiki/Exporting-Data-from-Twine-to-JSON). We'll need this file later when we import the story into Prairie!
+
+Now, let's create our 3D space in Unity.
 ## Adding the Twine story to Unity
 Let's add the Twine story we created earlier to Unity. Follow our tutorial on importing a Twine story into your project [here](https://github.com/mjavaly/Prairie/wiki/Importing-Twine-Data-into-Unity-with-Prairie). Essentially, you need to drag the JSON file into your project directory in Unity.
 
