@@ -108,7 +108,7 @@ Now, we'll add colors to each plane to make them match up with their names. To d
 
 To create each Material, go to the Unity menubar and click "Assets". Then in the "Create" submenu, choose "Material". Do this three times, and name each Material after one of the colors we're using (green and red).
 
-![](https://media.giphy.com/media/l0ExtS8MknhOKNbwY/giphy.gif)
+[![](https://thumbs.gfycat.com/SaltySnappyCow-size_restricted.gif)](https://gfycat.com/SaltySnappyCow)
 
 To set each material's color, click the material and click the color chooser icon next to "Albedo". For easy access to a green and a red color, we'll use the XYZ axis controller GUI in the top right corner of the scene. (The X direction is red, the Y direction is green).
 
