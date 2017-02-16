@@ -166,23 +166,19 @@ Try playing your story now. See how it looks! Next, we'll start adding support f
 [![](https://thumbs.gfycat.com/FantasticLinearIndianelephant-size_restricted.gif)](https://gfycat.com/FantasticLinearIndianelephant)
 
 ## Adding the cylinder and the sphere
-There's another aspect to the story, besides stepping onto different platforms: you can click objects!
+There's another aspect to the story, besides stepping onto different platforms: you can click objects! (In fact, that's how you "win" this game).
 
-So, let's add our cylinder and sphere -- the ones that the Twine story talks about. You can do this in the same way that we added Planes earlier: right click in the Hierarchy panel and add 3D objects for a cylinder and a sphere.
+So, let's add our cylinder and sphere -- the ones that the Twine story talks about. You can do this in the same way that we added Planes earlier: right click in the Hierarchy panel and add 3D objects for a cylinder and a sphere. The cylinder goes on the green platform and the sphere goes on the red.
 
-![](https://media.giphy.com/media/l0Exj8aA6pjoy2sy4/giphy.gif)
+[![](https://thumbs.gfycat.com/RaggedHandmadeHorse-size_restricted.gif)](https://gfycat.com/RaggedHandmadeHorse)
 
-Now, when you interact with the cylinder (**while in the "Green Platform" Twine node**), we want to activate the "Click the cylinder" Twine node. So, add a `Next Twine Node Interaction` to the cylinder object, and drag in the "Click the cylinder node" as its Next Twine Node Object.
+Now, when you interact with the cylinder (**while in the "Green Platform" Twine node**), we want to activate the "Click the cylinder" Twine node (so that your story "remembers" that you've clicked the cylinder). So, add an `Associated Twine Nodes` component to the cylinder object, and choose the "Click the cylinder node" as its associated Twine node.
 
-![](https://media.giphy.com/media/l3q2Fz5RKRLgBPq2A/giphy.gif)
+[![](https://thumbs.gfycat.com/AstonishingSpotlessAmericanblackvulture-size_restricted.gif)](https://gfycat.com/AstonishingSpotlessAmericanblackvulture)
 
-After we've clicked the cylinder, we should be able to click the sphere and enter the "victory state" (the node with the title "Click the sphere"). This node is only reachable from the "Red platform after clicking cylinder" node. So, when we're in the "Click the cylinder node", we want to enter the "Red platform after clicking cylinder" node upon entering the red platform again. Since we can only trigger `Next Twine Node Interaction`s that trigger child Twine nodes of our current Twine node, we don't have to worry about triggering the Red Platform's other `Next Twine Node Interaction`, the one that triggers the old "Red platform" node, since that node isn't a child of "Click the cylinder node".
+After we've clicked the cylinder, we should be able to click the sphere and enter the "victory state" (the node with the title "Click the sphere"). So we should associated the  "Click the sphere" node with the sphere. Note that it will only be triggered if the currently active node is the "Red platform after clicking cylinder" node, since that is the only parent node of "Click the sphere".
 
-So, we need to add another `Next Twine Node Interaction` to the Red Platform object -- this time, the interaction should trigger the "Red platform after clicking cylinder" node.
-
-![](https://media.giphy.com/media/26xBRHCWYJZjsPdCg/giphy.gif)
-
-Now, let's add the final `Next Twine Node Interaction` interaction to the sphere. This interaction should activate the "Click the sphere" node (and it will only be triggered if the currently active node is the "Red platform after clicking cylinder" node, since that is the only parent node of "Click the sphere").
+[![](https://thumbs.gfycat.com/UnfortunateMellowFugu-size_restricted.gif)](https://gfycat.com/UnfortunateMellowFugu)
 
 **Note:** When we add these interactions for clicking objects, you can enter text in the component's prompt field. This text will show the user a prompt when they mouse over your object: "Press F to {prompt here}." So, perhaps some good prompt text would be "touch the cylinder" and "touch the sphere" for the respective interactions.
 
