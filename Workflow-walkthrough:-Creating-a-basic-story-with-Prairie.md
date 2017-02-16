@@ -159,9 +159,11 @@ If you've named your platforms and Twine nodes the same way as we have in this t
 
 [![](https://thumbs.gfycat.com/LivelySpiritedBull-size_restricted.gif)](https://gfycat.com/LivelySpiritedBull)
 
-**Note:** we also want to associate the Twine node called "Red platform after clicking cylinder" with the red platform, because that Twine node will be activated when we walk onto the red platform *if we're coming from the "Click the cylinder" node* (it won't be triggered when we come from the "White platform" node, since our Twine node doesn't have that as a possible story path!).
+**Note:** we also want to associate the Twine node called "Red platform after clicking cylinder" with the red platform, because that Twine node will be activated when we walk onto the red platform *if we're coming from the "Click the cylinder" node* (it won't be triggered when we come from the "White platform" node, since our Twine node doesn't have that as a possible story path!). So, the red platform will have *two* associated Twine nodes, whereas the other platforms will only have one.
 
-Try playing your story now. See how it looks! Next, we'll start adding support for clicking objects and winning.
+Try playing your story now. See how it looks! Next, we'll start adding support for clicking objects and winning. Here's what ours looks like:
+
+[![](https://thumbs.gfycat.com/FantasticLinearIndianelephant-size_restricted.gif)](https://gfycat.com/FantasticLinearIndianelephant)
 
 ## Adding the cylinder and the sphere
 There's another aspect to the story, besides stepping onto different platforms: you can click objects!
