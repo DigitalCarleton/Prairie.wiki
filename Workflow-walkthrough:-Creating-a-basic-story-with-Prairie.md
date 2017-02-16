@@ -102,7 +102,7 @@ Begin by creating a new scene in Unity. Before we begin, note that everything in
 
 In our blank scene, we want to add our three platforms, along with walkways between them. To do this, right click in the *Hierarchy* panel on the left and from the *3D Object* section, choose *Plane*. Repeat this three times to create our three planes. Name each plane according to its color (i.e. "Red platform", "Green platform", and "White platform").
 
-[![](https://giant.gfycat.com/HealthyBrokenDuckling.gif)](https://gfycat.com/HealthyBrokenDuckling)
+[![](https://thumbs.gfycat.com/HealthyBrokenDuckling-size_restricted.gif)](https://gfycat.com/HealthyBrokenDuckling)
 
 Now, we'll add colors to each plane to make them match up with their names. To do this, we'll create a Unity Material and set that material to have a color. We'll create one Material for red and one Material for green. The white platform is white by default, so we don't need to add any color to it.
 
