@@ -110,21 +110,21 @@ To create each Material, go to the Unity menubar and click "Assets". Then in the
 
 [![](https://thumbs.gfycat.com/SaltySnappyCow-size_restricted.gif)](https://gfycat.com/SaltySnappyCow)
 
-To set each material's color, click the material and click the color chooser icon next to "Albedo". For easy access to a green and a red color, we'll use the XYZ axis controller GUI in the top right corner of the scene. (The X direction is red, the Y direction is green).
+To set each material's color, click the material and click the color eyedropper icon next to "Albedo". For easy access to a green and a red color, we'll use the XYZ axis controller GUI in the top right corner of the scene as a color reference. (The X direction is red, the Y direction is green).
 
-![](https://media.giphy.com/media/26xBL18qMQEHSfgSA/giphy.gif)
+[![](https://thumbs.gfycat.com/WellgroomedWealthyAmericantoad-size_restricted.gif)](https://gfycat.com/InfantileDecentHeifer)
 
 Now, drag each material onto its corresponding platform to color that platform.
 
-![](https://media.giphy.com/media/l3q2yPvwEaxyrDTDW/giphy.gif)
+[![](https://thumbs.gfycat.com/WellgroomedWealthyAmericantoad-size_restricted.gif)](https://gfycat.com/InfantileDecentHeifer)
 
 With our planes colored, it is easy to separate them in the space. Leave the white platform where it is, and move the green and red platforms away from it as shown in the GIF below.
 
-![](https://media.giphy.com/media/l3q2TLlkFQQxILIBO/giphy.gif)
+[![](https://thumbs.gfycat.com/BriefIncompatibleAbyssiniancat-size_restricted.gif)](https://gfycat.com/BriefIncompatibleAbyssiniancat)
 
 After separating the planes, create two more planes to connect all the planes to the white plane.
 
-![](https://media.giphy.com/media/26gsfjDsdg7YA9Zwk/giphy.gif)
+[![](https://thumbs.gfycat.com/UnacceptableNarrowAmazondolphin-size_restricted.gif)](https://gfycat.com/UnacceptableNarrowAmazondolphin)
 
 ## Adding the Interactor
 Now we'll begin incorporating components from the Prairie framework. First, we need to add a First Person Interactor. This will act as our controller when we play the game --- it will allow the user to walk through the space as a first person player. To create this, add a `FPSController` prefab from Unity's Character Standard Assets. Then, attach a `First Person Interactor` component to it.
