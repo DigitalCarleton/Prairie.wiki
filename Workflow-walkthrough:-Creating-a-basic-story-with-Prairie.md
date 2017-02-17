@@ -188,4 +188,5 @@ When we added these `Associated Twine Nodes` components, you may have noticed th
 You've now reviewed some basic Prairie concepts while creating a very simple game! Try pressing Play to see what you've created. Here's what ours looks like:
 
 [![](https://thumbs.gfycat.com/ConsiderateGloriousIchthyosaurs-size_restricted.gif)](https://gfycat.com/ConsiderateGloriousIchthyosaurs)
+
 (Click the GIF to see a larger version!)
