@@ -14,6 +14,9 @@ There are 3 ways to add an interaction. The easiest would be to open the add com
 
 Interactions can also be added by searching the name of the interaction in the add component menu, or by navigating to `Prairie->framework->scripts->interactions` in Unity's file explorer and dragging the script for your desired interaction onto the object. 
 
+
+**A list of all available interactions can be found [here](https://github.com/mjavaly/Prairie/wiki/Interactions-Catalog).**
+
 ## Prompts
 Upon adding an interaction to an object (with the exception of annotations), a prompt component will also be added to that object. The prompt is the text that the player will see when mousing over an object they can interact with. Most interactions are auto-populated with a default value, but this value can be changed. If the prompt field is left empty, there will be no text displayed when a user looks at the object. 
 
