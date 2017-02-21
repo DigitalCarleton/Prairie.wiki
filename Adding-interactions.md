@@ -1,6 +1,8 @@
 ## Adding the FirstPersonInteractor
 To be able to use Prairie's interactions a `FirstPersonInteractor` component must be added to the player object. The  easiest way to do this is to use Praire's `Prairie Player` prefab. This can be found in the Prairie folder in assets, under `framework->prefabs`. If you would like to use your own player, you can add the component `FirstPersonInteractor` to it, either by searching for it in the add component menu, or finding it in the add component menu under `Prairie->Player` (**Need to double check that that is the right place, add gif of this?**).
 
+[![](https://thumbs.gfycat.com/KeenBouncyArabianwildcat-size_restricted.gif)](https://gfycat.com/KeenBouncyArabianwildcat)
+
 # Adding Interactions to Game Objects
 ## Adding a Collider
 For the player to be able to 'see' interactions, the object holding the interaction must have a collider attached to it. These can be added through the add component menu. 
@@ -23,7 +25,8 @@ Upon adding an interaction to an object (with the exception of annotations), a p
 ### Cyclic Prompts
 There is an option to make a prompt 'cyclic' by checking the `cyclic prompt` box. This will show an extra text field, which allows for two prompts to be used on an object, where these prompts alternate every time the object is interacted with. This is especially useful in situations where the event would logically 'toggle' such as turning lights on and off, or opening and closing doors.
 
-**gif of adding cyclic prompts, and how they work**
+[![](https://thumbs.gfycat.com/FancyEminentDikkops-size_restricted.gif)](https://gfycat.com/FancyEminentDikkops)
+[![](https://thumbs.gfycat.com/CreepyHandyAcornbarnacle-size_restricted.gif)](https://gfycat.com/CreepyHandyAcornbarnacle)
 
 ###Twine Node Prompts
 **TODO**
