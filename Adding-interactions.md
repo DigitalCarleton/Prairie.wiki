@@ -1,5 +1,5 @@
 ## Adding the FirstPersonInteractor
-To be able to use Prairie's interactions a `FirstPersonInteractor` component must be added to the player object. The  easiest way to do this is to use Praire's `Prairie Player` prefab. This can be found in the Prairie folder in assets, under `framework->prefabs`. If you would like to use your own player, you can add the component `FirstPersonInteractor` to it, either by searching for it in the add component menu, or finding it in the add component menu under `Prairie->Utility` (**Need to double check that that is the right place, add gif of this?**).
+To be able to use Prairie's interactions a `FirstPersonInteractor` component must be added to the player object. The  easiest way to do this is to use Praire's `Prairie Player` prefab. This can be found in the Prairie folder in assets, under `framework->prefabs`. If you would like to use your own player, you can add the component `FirstPersonInteractor` to it, either by searching for it in the add component menu, or finding it in the add component menu under `Prairie->Player` (**Need to double check that that is the right place, add gif of this?**).
 
 # Adding Interactions to Game Objects
 ## Adding a Collider
