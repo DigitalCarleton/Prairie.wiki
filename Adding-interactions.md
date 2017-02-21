@@ -25,7 +25,7 @@ Upon adding an interaction to an object (with the exception of annotations), a p
 ### Cyclic Prompts
 There is an option to make a prompt 'cyclic' by checking the `cyclic prompt` box. This will show an extra text field, which allows for two prompts to be used on an object, where these prompts alternate every time the object is interacted with. This is especially useful in situations where the event would logically 'toggle' such as turning lights on and off, or opening and closing doors.
 
-[![](https://thumbs.gfycat.com/FancyEminentDikkops-size_restricted.gif)](https://gfycat.com/FancyEminentDikkops)
+[![](https://thumbs.gfycat.com/FancyEminentDikkops.gif)](https://gfycat.com/FancyEminentDikkops)
 [![](https://thumbs.gfycat.com/CreepyHandyAcornbarnacle-size_restricted.gif)](https://gfycat.com/CreepyHandyAcornbarnacle)
 
 ###Twine Node Prompts
