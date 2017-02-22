@@ -2,11 +2,13 @@ Swivel interactions allows cubes and imported 3D models to behave like doors.
 
 ## Adding Swivel Interactions To Basic Cubes
 
-Swivel interactions are added in the same way as other interactions, either by searching for "swivel" when adding a component, or by finding it in the list of scripts.
+There are two use cases for this interaction, the first of which is Unity's basic Cube object. This case is fairly simple, because the Box Collider used by the interaction already comes attached to Unity's basic Cube:
 
-Once the interaction has been added, make sure that your cube has a "Box Collider" attached to it.
+![](https://fat.gfycat.com/LavishUnawareCony.gif)
 
-gifs to come...
+Now that we've got our Cube and Box Collider, we can resize the Cube to look like a door, and attach our Swivel interaction:
+
+![](https://fat.gfycat.com/CapitalImpassionedDuiker.gif)
 
 ## Adding Swivel Interactions to Imported Prefabs
 
