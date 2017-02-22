@@ -10,6 +10,10 @@ Now that we've got our Cube and Box Collider, we can resize the Cube to look lik
 
 ![](https://fat.gfycat.com/CapitalImpassionedDuiker.gif)
 
+Our cube now functions as a door! The "Open From Left" flag has not been checked, so this one opens from the right:
+
+![](https://fat.gfycat.com/ScalyLikableDonkey.gif)
+
 ## Adding Swivel Interactions to Imported Prefabs
 
 more info to come...
