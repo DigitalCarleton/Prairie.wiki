@@ -16,4 +16,4 @@ Our cube now functions as a door! The "Open From Left" flag has not been checked
 
 ## Adding Swivel Interactions to Imported Prefabs
 
-more info to come...
+As you develop your game, it may make more sense to include a more detailed door object instead of Unity's standard Cube. Luckily, Unity's [Asset Store](https://www.assetstore.unity3d.com/en/#!/)  
