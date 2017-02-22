@@ -4,7 +4,7 @@ Slideshow interactions allow for the display of a sequence of image slides, betw
 
 As with other Prairie interactions, slideshow interactions are added either by searching for "slideshow" when adding a component, or by directly finding the ```Slideshow``` script and attaching it to the object.
 
-[![](https://fat.gfycat.com/AggressiveShamefulFieldmouse.gif)](https://gfycat.com/AggressiveShamefulFieldmouse)
+![Adding a slideshow interaction](https://gfycat.com/AggressiveShamefulFieldmouse.gif)
 
 After adding the interaction to the desired object, the user must specify the number of slides within the slideshow in the "Size" field.  Next, the user must add individual pictures into the "Element" slots of the slideshow.  Clicking on the small circle icon next to a slot will bring up a small menu of all the image files available from the current project.  Alternatively, the user can add images by dragging and dropping image files into the appropriate slot, keeping in mind that the image files to be used must be within the project files. 
 
