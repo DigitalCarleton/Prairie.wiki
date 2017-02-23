@@ -12,4 +12,4 @@ Below is a table of all the interactions Prairie comes packaged with.  Click on 
 | [Swivel](https://github.com/mjavaly/Prairie/wiki/Swivel) | Rotates an object 90° | Interactive doors |
 | [Debug](https://github.com/mjavaly/Prairie/wiki/Debug-Interaction) | Prints a message to the Unity console | Testing your game |
 | Trigger | Causes interactions on _other_ objects to activate | Triggering multiple actions at once or propagating an interaction to a different object |  |
-| [NextTwine](https://github.com/mjavaly/Prairie/wiki/TwineNodes) | Advances a Twine story to the selected `TwineNode` | Progressing through the Twine story imported into the game |
+| NextTwine | Advances a Twine story to the selected `TwineNode` | Progressing through the Twine story imported into the game |
