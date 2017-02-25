@@ -10,9 +10,11 @@ Now that we've got our Cube and Box Collider, we can resize the Cube to look lik
 
 ![](https://fat.gfycat.com/CapitalImpassionedDuiker.gif)
 
-Our cube now functions as a door! The "Open From Left" flag has not been checked, so this one opens from the right:
+Our cube now functions as a door! The "Open From Left?" flag has not been checked, so this one opens from the right:
 
 ![](https://fat.gfycat.com/FlamboyantUncomfortableIndianglassfish.gif)
+
+**Note:** if you want your door to open in the opposite direction (e.g. pull instead of push), just turn it 180 degrees on its Y-axis! You can do this in the "Transform" section of the editor.
 
 ## Adding Swivel Interactions to 3D Models
 
