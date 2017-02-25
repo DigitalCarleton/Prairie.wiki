@@ -14,4 +14,4 @@ After adding the interaction to the desired object, the user must add slides wit
 
 Note that the user can also delete image slots using the small remove (-) button to the right of each slot.
 
-If the user has left an image slot empty, the slideshow, when played, will show blank at the position of the empty slot.
+If the user has left an image slot empty, the slideshow, when played, will show blank at the position of the empty slot.  the Inspector will notify the user if this happens.
