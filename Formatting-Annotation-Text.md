@@ -10,7 +10,7 @@ Simple formatting such as color, font size, bold, and italics are supported. For
 ### Including Images
 To include images in your annotation, insert the following, where 'filename' is the name of the file.
 
-`<img src"filename">`
+`<img src="filename">`
 
 All images for an annotation must be saved to the same folder, which will be defined when setting up the annotation.
 
