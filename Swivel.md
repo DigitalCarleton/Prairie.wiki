@@ -14,7 +14,9 @@ Our cube now functions as a door! The "Open From Left?" flag has not been checke
 
 ![](https://fat.gfycat.com/FlamboyantUncomfortableIndianglassfish.gif)
 
-**Note:** if you want your door to open in the opposite direction (e.g. pull instead of push), just turn it 180 degrees on its Y-axis! You can do this in the "Transform" section of the editor.
+**Note:** if you want your door to open in the opposite direction (e.g. pull instead of push), just turn it 180 degrees on its Y-axis! You can do this in the "Transform" section of the editor:
+
+![](https://fat.gfycat.com/FreeCourteousLamb.gif)
 
 ## Adding Swivel Interactions to 3D Models
 
