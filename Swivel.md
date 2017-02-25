@@ -24,4 +24,4 @@ Notice how the Box Collider doesn't fit the shape of the door. If we attach our 
 
 ![](https://fat.gfycat.com/IdenticalFlusteredBuzzard.gif)
 
-The Collider doesn't have to perfectly match the door's shape, but the closer it is, the more natural the open and close will look.
+The Collider doesn't have to perfectly match the door's shape, but the closer it is, the more natural the open and close will look. After we attach our Swivel, our door functions as it should!
