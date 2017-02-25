@@ -14,6 +14,14 @@ Our cube now functions as a door! The "Open From Left" flag has not been checked
 
 ![](https://fat.gfycat.com/FlamboyantUncomfortableIndianglassfish.gif)
 
-## Adding Swivel Interactions to Imported Prefabs
+## Adding Swivel Interactions to 3D Models
 
 As you develop your game, it may make more sense to include a more detailed door object instead of Unity's standard Cube. Luckily, Unity's [Asset Store](https://docs.unity3d.com/Manual/AssetStore.html) is a great resource for a variety of 3D models. Using Swivel with these door models is similar to the cube example above, with a few extra steps. First, the model may not come with a box collider, and if it does, the collider may not match the actual dimensions of the object like it did with our cube. To fix this, we must attach a box collider and size it to match our door model.
+
+![](https://fat.gfycat.com/KaleidoscopicOffensiveBalloonfish.gif)
+
+Notice how the Box Collider doesn't fit the shape of the door. If we attach our Swivel now, it won't know what the door looks like! So we resize the Collider like this:
+
+![](https://fat.gfycat.com/IdenticalFlusteredBuzzard.gif)
+
+The Collider doesn't have to perfectly match the door's shape, but the closer it is, the more natural the open and close will look.
