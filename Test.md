@@ -1,1 +1,0 @@
-[![](https://fat.gfycat.com/LiveAptEasternnewt.gif)](https://gfycat.com/LiveAptEasternnewt)
